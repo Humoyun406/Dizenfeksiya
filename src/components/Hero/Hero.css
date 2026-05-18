@@ -1,0 +1,104 @@
+.hero {
+  margin-top: 100px;
+  width: 100%;
+  padding: 60px 0;
+  overflow: hidden; 
+}
+
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-box {
+  flex: 1;
+}
+
+.hero-box-title {
+  display: inline-block;
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 64px;
+  letter-spacing: 0;
+  color: #3375FF;
+  margin-bottom: 24px;
+  transition: color 0.3s ease;
+}
+
+.hero-box-text {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0;
+  color: #333333;
+  opacity: 0.7;
+  max-width: 480px;
+  margin-bottom: 40px;
+  transition: opacity 0.3s ease;
+}
+
+.hero-box-text:hover {
+  opacity: 1;
+}
+
+.hero-box-btn {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background-color: #3375FF;
+  padding: 15px 32px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(51, 117, 255, 0.3);
+}
+
+.hero-box-btn:hover {
+  color: blue;
+  background-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(51, 117, 255, 0.4);
+  
+}
+
+.hero-box-btn:active {
+  transform: translateY(0) scale(0.96);
+  box-shadow: 0 2px 10px rgba(51, 117, 255, 0.2);
+}
+
+.hero-wrapper {
+  flex: 1;
+  display: flex;
+  position: relative; 
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-wrapper-Fon {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  position: relative;
+  z-index: 1; 
+}
+
+.hero-wrapper-circle {
+  position: absolute;
+  left: -20px; 
+  top: 10%;  
+  width: 170px;
+  height: 210px;
+  object-fit: contain;
+  z-index: 2;  
+  animation: float 4s ease-in-out infinite; 
+}
+

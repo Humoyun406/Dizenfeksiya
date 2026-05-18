@@ -1,0 +1,27 @@
+{
+  "header": {
+    "service": "Xizmatlar",
+    "about": "Biz haqimizda",
+    "faq": "Ko'p beriladigan savollar",
+    "contact": "Aloqa",
+    "button": "Kirish"
+  },
+
+
+  "hero":{
+  "title":"Dizenfeksiya xizmati",
+  "text":"Bizning ko’p yillardan beri o’z faoliyatini olib kelayotgan kompaniyamiz Mijozlarimiz bizdan mamnun",
+  "btn":"Bog'lanish"
+},
+
+
+"Section"{
+  "title":"Avfzalliklarimiz",
+  "xizmat":"Tezda xizmat ko’rsatish",
+  "text":"Bizning ko’p yillardan beri o’z faoliyatini olib kelayotgan kompaniyamiz Mijozlarimiz bizdan mamnun",
+  "yetuk":"Yetuk mutahasislaimiz",
+  "malumot":"Bizning ko’p yillardan beri o’z faoliyatini olib kelayotgan kompaniyamiz Mijozlarimiz bizdan mamnun",
+  "vaqtda":"Sizga maqul vaqtda",
+  "mamnun":"Bizning ko’p yillardan beri o’z faoliyatini olib kelayotgan kompaniyamiz Mijozlarimiz bizdan mamnun"
+}
+}

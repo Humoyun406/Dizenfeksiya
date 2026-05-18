@@ -1,0 +1,29 @@
+{
+  "header": {
+    "service": "Services",
+    "about": "About Us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "button": "Login"
+  },
+
+  "hero": {
+    "title": "Disinfection Services",
+    "text": "Our company, which has been operating for many years, makes our customers happy",
+    "btn": "Contact Us"
+  },
+
+  "Section": {
+    "title": "Our Advantages",
+    "xizmat": "Fast Service",
+    "text": "Our company, which has been operating for many years, makes our clients satisfied",
+    "titlee": "Our Experienced Specialists",
+    "textt": "Our company, which has been operating for many years, makes our clients satisfied",
+    "titleee": "At a convenient time for you",
+    "teext": "Our company, which has been operating for many years, makes our clients satisfied",
+    "yetuk": "Our Experienced Specialists",
+    "malumot": "Our company, which has been operating for many years, makes our clients satisfied",
+    "vaqtda": "At a convenient time for you",
+    "mamnun": "Our company, which has been operating for many years, makes our clients satisfied"
+  }
+}
